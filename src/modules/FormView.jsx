@@ -281,7 +281,7 @@ const MyForm = props => {
               data,
               (k, v) => {
                 if(k === "files") {
-                  return v ? v.map(f => f.name) : [];
+                  return v ? v.map(f => ({name: f.name, type: f.type, size: f.size})) : [];
                 }
                 return v;
               },
