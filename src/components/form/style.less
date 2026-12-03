@@ -29,7 +29,7 @@ form {
       cursor: pointer;
       border-radius: @input-border-radius;
       background-color: var(--input-bg-color);
-      border: 1px solid rgba(0,0,0,0.06);
+      border: 1px solid rgba(0,0,0,0.07);
 
       &::after {
         content: "";
@@ -280,7 +280,6 @@ form {
         margin-left: @base-unit + 2px;
         cursor: pointer;
         display: inline-block;
-
       }
 
       &:hover {
@@ -346,13 +345,16 @@ form {
   > .fu-content {
     background-color: var(--input-bg-color);
     border-radius: @input-border-radius;
-    border: 1px solid rgba(0,0,0,0.06);
+    border: 1px solid rgba(0,0,0,0.1);
     > .actions {
       padding: @padding-tiny + 2;
       display: flex;
       // flex-direction: row-reverse;
       justify-content: flex-end;
-      border-bottom: 1px solid rgba(0,0,0,0.06);
+      border-bottom: 1px solid rgba(0,0,0,0.04);
+      > .action {
+        font-size: 0.9rem;
+      }
     }
     > .files {
       padding: 0;
@@ -367,7 +369,7 @@ form {
         margin: 0;
         padding: @base-unit @base-unit + 4;
         font-size: 0.9em;
-        border-bottom: 1px solid rgba(0,0,0,0.06);
+        border-bottom: 1px solid rgba(0,0,0,0.1);
 
         &:hover {
           background-color: rgba(0,0,0,0.04);
@@ -449,7 +451,6 @@ form {
   background-color: var(--input-bg-color);
   color: var(--input-text-color);
   border-radius: @input-border-radius;
-  border: 1px solid rgba(0,0,0,0.06);
 
   > .multi-select-item {
     font-size: 0.95em;
